@@ -1,0 +1,19 @@
+# Dataset: ~100,000 files, never commit (the notebook unpacks it to /tmp)
+aclImdb/
+aclImdb_v1.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local tokenizer copies / editors / OS
+bert-base-uncased/
+.vscode/
+.idea/
+.DS_Store
