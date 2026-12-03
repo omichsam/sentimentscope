@@ -7,4 +7,4 @@ tokenizers==0.15.2
 
 # notebook plots, README figures and tests
 matplotlib==3.8.4
-pytest==8.2.0
+pytest==9.0.3
